@@ -44,10 +44,7 @@ El sensor infrarojo a utilizar es analógico. Dado el comportamiento no lineal d
 El sensor ultrasónico es digital. Para activarlo, hay que aplicar una señal digital en alto (HIGH) por al menos 10us en la terminal de "tirgger". Para esto, se utilizará un pin I/O del microcontrolador donde, luego de que la señal se ponga en alto, se habilite una interrupción temporal de 10us y, luego de este tiempo, la señal se pone en bajo (LOW) y se deshabilite la interrupción.
 </p>
 <p align="justify">
-Para medir el tiempo que dura la señal de "echo", se utilizará un pin del microcontrolador donde implementará una interrupción por eventos de tal manera que, cuando se detecte el flanco de subida, el contador se reinicie y, cuando se detecte el flanco de bajada, se determine el tiempo en microsegundos.
-</p>
-<p align="justify">
-Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia (dividir el tiempo en microsegundos entre 58) en el microcontrolador.
+Para medir el tiempo que dura la señal de "echo", se utilizará un pin del microcontrolador donde implementará una interrupción por eventos de tal manera que, cuando se detecte el flanco de subida, el contador se reinicie y, cuando se detecte el flanco de bajada, se determine el tiempo en microsegundos. Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia (dividir el tiempo en microsegundos entre 58) en el microcontrolador.
 </p>
 <p align="justify">
 <b>Nota:</b> hay que tener en cuenta que el sensor trabaja con señales digitales de 5V y el microcontrolador de 3.3V. Se debe adaptar el hardware en función de esto.
@@ -56,4 +53,15 @@ Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia
 ## Filtrar los datos
 <p align="justify">
 Se implementará un filtro de datos de tipo "moving average" (promedio). En primera instancia, se considerará tomar 5 muestras en cada paso del motor, sin embargo, esto puede cambiar según el desempeño global del sistema.
+</p>
+
+## Envío de la data del microcontrolador al PC
+<p align="justify">
+Para la comunicación entre el microcontrolador y la PC se utilizará el modulo bluetooth, conectándolo al microcontrolador por el puerto serial mediante la interfaz DB9 RS232. Se define una trama para el envío de los datos que consta de 4 bytes que, además de incluir los datos, incluye bytes de cabecera para la sincronización.
+</p>
+
+<p align="center">
+   <img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/anteproyecto/trama.png">
+   <br>
+   <em>Trama para el envío de datos. P: posición del motor. S: data del SONAR. L: data del LIDAR</em>
 </p>
