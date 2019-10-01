@@ -65,3 +65,16 @@ Para la comunicación entre el microcontrolador y la PC se utilizará el modulo 
    <br>
    <em>Trama para el envío de datos. P: posición del motor. S: data del SONAR. L: data del LIDAR</em>
 </p>
+
+* Control del motor
+<p align="justify">
+El motor tiene un driver que se controla con señales digitales para dar los pasos. La tabla de los pasos se muestra a continuación.
+</p>
+<p align="center">
+   <img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/anteproyecto/Se%C3%B1ales%20de%20control%20del%20motor.png" heigh="2822" width="670">
+   <br>
+   <em>Señales de control para el motor. Izquierda: un paso. Derecha: medios pasos.</em>
+</p>
+<p align="justify">
+Para implementar el control de el motor basado en la tabla, se almacenarán los valores de la tabla en un arreglo en la memoria del microcontrolador. Se utilizará una variable como contador que se incrementa a medida que el motor da un paso que, además de servir para saber la posición del motor en el momento, mediante la operación módulo 4 (módulo 8 si se trabaja a medios pasos) se pueda saber la señal que hay que aplicar para dar el siguiente paso. 
+</p>
