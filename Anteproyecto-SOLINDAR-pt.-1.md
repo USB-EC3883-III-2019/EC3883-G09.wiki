@@ -52,3 +52,8 @@ Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia
 <p align="justify">
 <b>Nota:</b> hay que tener en cuenta que el sensor trabaja con señales digitales de 5V y el microcontrolador de 3.3V. Se debe adaptar el hardware en función de esto.
 </p>
+
+## Filtrar los datos
+<p align="justify">
+Se implementará un filtro de datos de tipo "moving average" (promedio). En primera instancia, se considerará tomar 5 muestras en cada paso del motor, sin embargo, esto puede cambiar según el desempeño global del sistema.
+</p>
