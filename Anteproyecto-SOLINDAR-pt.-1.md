@@ -21,3 +21,14 @@ Elaboración de un sonar-lidar de dos dimensiones, de bajo costo y de fusión se
 * Sensor infrarojo: [GP2Y0A21YK](https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/datasheets/GP2Y0A21YK.pdf)
 * Módulo bluetooth: [eb501-SER](https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/datasheets/A7-UM-ebSerial.pdf)
 * Motor de pasos
+
+# Metodología
+
+<p align="justify"> 
+El siguiente diagrama de bloques muestra una vista general del funcionamiento del sistema. Las siguientes secciones explican cada uno de los bloques.
+</p>
+<p align="center">
+  <img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/anteproyecto/diagrama%20general.png" height="443" width="180">
+<br>
+<em>Diagrama de bloques general</em>
+</p>
