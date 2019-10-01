@@ -76,5 +76,5 @@ El motor tiene un driver que se controla con señales digitales para dar los pas
    <em>Señales de control para el motor. Izquierda: un paso. Derecha: medios pasos.</em>
 </p>
 <p align="justify">
-Para implementar el control de el motor basado en la tabla, se almacenarán los valores de la tabla en un arreglo en la memoria del microcontrolador. Se utilizará una variable como contador que se incrementa a medida que el motor da un paso que, además de servir para saber la posición del motor en el momento, mediante la operación módulo 4 (módulo 8 si se trabaja a medios pasos) se pueda saber la señal que hay que aplicar para dar el siguiente paso. 
+Para implementar el control de el motor basado en la tabla, se almacenarán los valores de la tabla en un arreglo en la memoria del microcontrolador. Se utilizará una variable como contador que se incrementa a medida que el motor da un paso que, además de servir para saber la posición del motor en el momento, mediante la operación módulo 4 (módulo 8 si se trabaja a medios pasos) se pueda saber la señal que hay que aplicar para dar el siguiente paso. Cuando el contador llegue a su máximo, se invierte el sentido de giro y se repite el mismo proceso. Se evaluará la opción de cambiar la dirección de giro manualmente, por hardware o en la interfaz en la PC.
 </p>
