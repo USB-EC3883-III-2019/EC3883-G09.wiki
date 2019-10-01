@@ -49,3 +49,6 @@ Para medir el tiempo que dura la señal de "echo", se utilizará un pin del micr
 <p align="justify">
 Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia (dividir el tiempo en microsegundos entre 58) en el microcontrolador.
 </p>
+<p align="justify">
+<b>Nota:</b> hay que tener en cuenta que el sensor trabaja con señales digitales de 5V y el microcontrolador de 3.3V. Se debe adaptar el hardware en función de esto.
+</p>
