@@ -37,3 +37,15 @@ El siguiente diagrama de bloques muestra una vista general del funcionamiento de
 <p align="justify"> 
 El sensor infrarojo a utilizar es analógico. Dado el comportamiento no lineal de la salida de voltaje en función de la distancia medida, se utilizará la resolución máxima posible del ADC (12 bits). Se evaluará la necesidad de caracterizar el sensor para tener una tabla de valores para comparar según el dato medido ya que, por su respuesta, no es posible determinar una expresión cerrada (ecuación) de la relación voltaje/distancia. Debido a esto, se evaluará la posibilidad de determinar la distancia con el microcontrolador o si resulta más conveniente determinarla en la PC, dada la capacidad de computo y tiempo que el proceso requiere.
 </p>
+
+## Medición del sensor ultrasónico (SONAR)
+
+<p align="justify">
+El sensor ultrasónico es digital. Para activarlo, hay que aplicar una señal digital en alto (HIGH) por al menos 10us en la terminal de "tirgger". Para esto, se utilizará un pin I/O del microcontrolador donde, luego de que la señal se ponga en alto, se habilita una interrupción temporal de 10us y, luego de este tiempo, la señal se pone en bajo y se deshabilita la interución.
+</p>
+<p align="justify">
+Para medir el tiempo que dura la señal de "echo", se utilizará un pin del microcontrolador donde implementará una interrupción por eventos de tal manera que, cuando se detecte el flanco de subida, el contador se reinicie y, cuando se detecte el flanco de bajada, se determine el tiempo en microsegundos.
+</p>
+<p align="justify">
+Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia (dividir el tiempo en microsegundos entre 58) en el microcontrolador.
+</p>
