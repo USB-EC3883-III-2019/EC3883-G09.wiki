@@ -1,0 +1,1 @@
+* [Anteproyecto SOLINDAR pt. 1](https://github.com/USB-EC3883-III-2019/EC3883-G09/wiki/Anteproyecto-SOLINDAR-pt.-1)
