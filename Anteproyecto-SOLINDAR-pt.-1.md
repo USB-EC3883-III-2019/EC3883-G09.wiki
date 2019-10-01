@@ -41,7 +41,7 @@ El sensor infrarojo a utilizar es analógico. Dado el comportamiento no lineal d
 ## Medición del sensor ultrasónico (SONAR)
 
 <p align="justify">
-El sensor ultrasónico es digital. Para activarlo, hay que aplicar una señal digital en alto (HIGH) por al menos 10us en la terminal de "tirgger". Para esto, se utilizará un pin I/O del microcontrolador donde, luego de que la señal se ponga en alto, se habilita una interrupción temporal de 10us y, luego de este tiempo, la señal se pone en bajo y se deshabilita la interución.
+El sensor ultrasónico es digital. Para activarlo, hay que aplicar una señal digital en alto (HIGH) por al menos 10us en la terminal de "tirgger". Para esto, se utilizará un pin I/O del microcontrolador donde, luego de que la señal se ponga en alto, se habilite una interrupción temporal de 10us y, luego de este tiempo, la señal se pone en bajo (LOW) y se deshabilite la interrupción.
 </p>
 <p align="justify">
 Para medir el tiempo que dura la señal de "echo", se utilizará un pin del microcontrolador donde implementará una interrupción por eventos de tal manera que, cuando se detecte el flanco de subida, el contador se reinicie y, cuando se detecte el flanco de bajada, se determine el tiempo en microsegundos.
