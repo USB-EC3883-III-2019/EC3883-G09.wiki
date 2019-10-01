@@ -32,3 +32,8 @@ El siguiente diagrama de bloques muestra una vista general del funcionamiento de
 <br>
 <em>Diagrama de bloques general</em>
 </p>
+
+## Medición del sensor infrarojo (LIDAR)
+<p align="justify"> 
+El sensor infrarojo a utilizar es analógico. Dado el comportamiento no lineal de la salida de voltaje en función de la distancia medida, se utilizará la resolución máxima posible del ADC (12 bits). Se evaluará la necesidad de caracterizar el sensor para tener una tabla de valores para comparar según el dato medido ya que, por su respuesta, no es posible determinar una expresión cerrada (ecuación) de la relación voltaje/distancia. Debido a esto, se evaluará la posibilidad de determinar la distancia con el microcontrolador o si resulta más conveniente determinarla en la PC, dada la capacidad de computo y tiempo que el proceso requiere.
+</p>
