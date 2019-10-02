@@ -92,6 +92,12 @@ La interfaz grafica se realizara utilizando la framework de python PyQt5, en con
 </p>
 
 <p align="justify"> 
-
+Una primera aproximacion al diseno de la interfaz se muestra en la siguiente imagen. 
 </p> 
+
+<p align="center">
+   <img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/anteproyecto/interface.jpeg" heigh="2822" width="670">
+   <br>
+   <em>Diseño de la interfaz.</em>
+</p>
 
