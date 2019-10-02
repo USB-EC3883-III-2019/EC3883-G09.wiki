@@ -55,7 +55,7 @@ El sensor infrarojo a utilizar es analógico. Dado el comportamiento no lineal d
 ## Medición del sensor ultrasónico (SONAR)
 
 <p align="justify">
-El sensor ultrasónico es digital. Para activarlo, hay que aplicar una señal digital en alto (HIGH) por al menos 10us en la terminal de "tirgger". Para esto, se utilizará un pin I/O del microcontrolador donde, luego de que la señal se ponga en alto, se habilite una interrupción temporal de 10us y, luego de este tiempo, la señal se pone en bajo (LOW) y se deshabilite la interrupción.
+El sensor ultrasónico es digital. Para activarlo, hay que aplicar una señal digital en alto (HIGH) por al menos 10us en la terminal de "trigger". Para esto, se utilizará un pin I/O del microcontrolador donde, luego de que la señal se ponga en alto, se habilite una interrupción temporal de 10us y, luego de este tiempo, la señal se pone en bajo (LOW) y se deshabilite la interrupción.
 </p>
 <p align="justify">
 Para medir el tiempo que dura la señal de "echo", se utilizará un pin del microcontrolador donde implementará una interrupción por eventos de tal manera que, cuando se detecte el flanco de subida, el contador se reinicie y, cuando se detecte el flanco de bajada, se determine el tiempo en microsegundos. Para reducir el tamaño de la data a enviar, se hará el calculo de la distancia (dividir el tiempo en microsegundos entre 58) en el microcontrolador.
@@ -80,3 +80,14 @@ Para la comunicación entre el microcontrolador y la PC se utilizará el modulo 
    <em>Trama para el envío de datos. P: posición del motor. S: data del SONAR. L: data del LIDAR</em>
 </p>
 
+<p align="justify">
+La comunicacion serial sera manejada a traves de la libreria PySerial con la interfaz grafica. 
+</p>
+
+
+## Interfaz Grafica 
+
+<p align="justify">
+La interfaz grafica se realizara utilizando la framework de python PyQt5, en conjunto con las librerias especializadas para graficas y manipulacion de matrices, Matplotlib y Numpy, respectivamente. Tanto el desentramado como la sincronizacion con el dispositivo serial se llevara a cabo con la libreria PySerial, que en directa comunicacion con la interfaz grafica, graficaran los datos, punto a punto, en un grafico polar generado usando Matplotlib. 
+
+</p>
