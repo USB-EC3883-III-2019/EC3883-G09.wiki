@@ -88,6 +88,10 @@ La comunicacion serial sera manejada a traves de la libreria PySerial con la int
 ## Interfaz Grafica 
 
 <p align="justify">
-La interfaz grafica se realizara utilizando la framework de python PyQt5, en conjunto con las librerias especializadas para graficas y manipulacion de matrices, Matplotlib y Numpy, respectivamente. Tanto el desentramado como la sincronizacion con el dispositivo serial se llevara a cabo con la libreria PySerial, que en directa comunicacion con la interfaz grafica, graficaran los datos, punto a punto, en un grafico polar generado usando Matplotlib. 
-
+La interfaz grafica se realizara utilizando la framework de python PyQt5, en conjunto con las librerias especializadas para graficas y manipulacion de matrices, Matplotlib y Numpy, respectivamente. El desentramado como la sincronizacion con el dispositivo serial se llevara a cabo con la libreria PySerial, que en directa comunicacion con la interfaz grafica, graficaran los datos, punto a punto, en un grafico polar generado usando Matplotlib. La interfaz de ser capaz de reconstruir punto a punto los obstaculos detectados por ambos sensores, segun lo permita la resolucion. Asi mismo, se graficara tambien la reconstruccion a partir de la combinacion de la data de ambos sensores. 
 </p>
+
+<p align="justify"> 
+
+</p> 
+
