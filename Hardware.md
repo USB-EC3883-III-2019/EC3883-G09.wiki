@@ -1,0 +1,1 @@
+circuitos de proteccion/alimentacion, motor, sensores, micro
