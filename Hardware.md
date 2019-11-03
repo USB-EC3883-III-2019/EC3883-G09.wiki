@@ -69,7 +69,9 @@ Como la salida del sensor es analógica, hay que hacer uso del ADC del microcont
 # Motor
 
 <p align="justify">
-Se utilizó un motor de pasos y un diver, ambos con alimentación de 5V, de manera que se controla con una combianción de señales digitales provenientes del microcontrolador
+Se utilizó un motor de pasos y un 
+<a title="Schematic" href="https://github.com/ncertad/USB-EC3883/blob/master/docs/hardware/Stepper_motor_LabC/Control_Digital_Discreto/Stepper%20Motor%20Driver%20Schematic.pdf" target="_blank">driver<a>,
+ ambos con alimentación de 5V, de manera que se controla con una combianción de señales digitales provenientes del microcontrolador
 </p>
 
 <p align="center">
@@ -78,3 +80,44 @@ Se utilizó un motor de pasos y un diver, ambos con alimentación de 5V, de mane
 <em>Motor con plataforma para sensores (derecha) y driver (izquierda)</em>
 </p>
 
+# Circuito de alimentación y acondicionamiento
+
+<p align="justify">
+Para la <em><b>alimentación</b></em> de los circuitos integrados, sensores y motor, se utiliza un circuito regulador como el que se muestra a continuación.
+</p>
+
+<p align="center">
+<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/regulador.png">
+<br>
+<em>Circuito de alimentación</em>
+</p>
+
+<p align="justify">
+El circuito consta de un diodo de potencia que se conecta a la fuente y al regulador de 5 voltios, además de capacitores que eliminan el rizado de los voltajes de salida y de entrada. Los capacitores de 10 y 100uF son electrolíticos, el del 100pF es de tántalo.
+</p>
+
+<p align="justify">
+El circuito de <em><b>protección</em></b>, utilizado para las señales de entrada del microcontrolador (echo del sonar y voltaje del lidar), se muestra a continuación.
+</p>
+
+<p align="center">
+<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/preteccion.png">
+<br>
+<em>Circuito de protección</em>
+</p>
+
+<p align="justify">
+El circuito consta de un buffer realizado a partir de uno de los 4 op amps del integrado LM324. Además, se utiliza un capacitor electrolítico en la entrada de alimentación del integrado para evitar el rizado. La función del buffer es limitar la corriente que proviene de los sensores. A la salida del buffer se implementa un divisor de voltaje que se encarga de disminuir el voltaje proveniente de los sensores ya que ambos superan los 3V que soporta el microcontrolador.
+</p>
+
+<p align="justify">
+Además, se colocó un capacitor de 100uF en los terminales de VCC de cada sensor para mitigar la variaciones que puedan surgir por el consumo de corriente del motor.
+</p>
+
+# Asignación de pines
+
+<p align="center">
+<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/pin_layout.png" heigh="620" width="467">
+<br>
+<em>Asignación de pines del microcontrolador</em>
+</p>
