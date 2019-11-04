@@ -30,6 +30,10 @@ Como se mencionó en el parrafo anterior, para medir la duración (ancho tempora
 Respecto al <b><em>lidar</b></em>, puesto que el sensor se actualiza cada 50ms, se implementó una interrupción temporal que ocurre cada 60ms que habilita la medición; mientras la interrupción no ocurra, el programa permanece en estado IDLE. Esta interrupción se habilita antes de comenzar las mediciones y se deshabilita luego de concluir el proceso completo, es decir, luego de las iteraciones.  
 </p>
 
+<p align="justify">
+
+</p>
+
 # Movimiento del motor
 
 <p align="justify">
@@ -37,7 +41,7 @@ Luego de que termine el proceso de medición, se procede al movimiento del motor
 </p>
 
 <p align="justify">
-En cuanto a la resolución de los pasos, se tiene que el motor tiene que dar 96 medios pasos o 48 pasos completos para completar los 360°, esto implica que el motro gira 3.75° cada medio paso o 7.5° cada paso completo.
+En cuanto a la resolución de los pasos, se tiene que el motor tiene que dar 96 medios pasos o 48 pasos completos para completar los 360°, esto implica que <b>el motor gira 3.75° cada medio paso o 7.5° cada paso completo.</b>
 </p>
 
 <p align="justify">
