@@ -39,7 +39,7 @@ El motor se debe mover luego de que las mediciones se hayan realizado. Para gara
 # Filtro
 
 <p align="justify">
-El filtro implementado calcula el promedio de las mediciones realizadas (dos). El filtro se puede activar y desactivar pulsando el botón PTA2 del DEMOQE128; al activarlo, se enciende el LED PTC1 y al desactivarlo, el LED se apaga.
+El filtro implementado calcula el promedio de las mediciones realizadas (dos). El filtro se puede activar y desactivar pulsando el botón PTA2 del DEMOQE128; al activarlo, se enciende el LED PTC1 y al desactivarlo, el LED se apaga. Cuando el filtro se encuentra desactivado, el valor que se envía por el puerto serial es el de la última medición.
 </p>
 
 # Enviar data
