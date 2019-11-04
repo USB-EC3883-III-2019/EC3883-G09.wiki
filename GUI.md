@@ -42,7 +42,7 @@ def synchronize(dataSerial):
             break
 ```
 
-<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/dia1.PNG" />
+<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/dia1.PNG" style="align:center"/>
 
 ## Interfaz Grafica 
 
