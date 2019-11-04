@@ -1,13 +1,14 @@
+# Comunicación serial
 
-
-## Libreria  
-
-La comunicacion serial se realizo utilizando la libreria Pyserial. Esta libreria provee de una API que hace facil el manejo de la data obtenida por puerto serial. Utiliza la clase "bytes" para representar y operar sobre data adquirida desde un puerto serial. Sobre esta clase es posible realiza operaciones bit a bit (bitwise) lo que permite realizar facilmente el desentramado de la data recibida. 
+<p align="justify">
+La comunicación serial se realizó utilizando la librería Pyserial. Esta librería provee de una API que hace fácil el manejo de la data obtenida por puerto serial. Utiliza la clase "bytes" para representar y operar sobre data adquirida desde un puerto serial. Sobre esta clase es posible realiza operaciones bit a bit (bitwise) lo que permite realizar fácilmente el desentramado de la data recibida. 
+</p>
 
 ## Desentramado 
 
-El desentramado se realiza utilizando la rutina "receiveData". Esta rutina adquiere la data a traves de la instancia del puerto serial provista por la libreria Pyserial y lee el tamano de una trama completa. Antes de empezar a desentramar, se verifica que la trama obtenida este alineada correctamente. Si esto es asi, se procede a realizar el desentramado y asignacion de los valores para la posicion, sonar y lidar. Por el contrario, si no esta alineada, se procede a llamar la rutina "synchronize" para realizar el alineamiento. 
-
+<p align="justify">
+El desentramado se realiza utilizando la rutina "receiveData". Esta rutina adquiere la data a través de la instancia del puerto serial provista por la libreria Pyserial y lee el tamaño de una trama completa. Antes de empezar a desentramar, se verifica que la trama obtenida este alineada correctamente. Si esto es así, se procede a realizar el desentramado y asignación de los valores para la posición, sonar y lidar. Por el contrario, si no esta alineada, se procede a llamar la rutina "synchronize" para realizar el alineamiento. 
+</p>
 
 
 ```python
@@ -28,7 +29,9 @@ def receiveData(dataSerial):
 
 ```
 
-La rutina "synchronize" se encarga de sincronizar la data adquiriendo un byte por vez hasta que obtiene un byte con el primer bit en 0. Una vez esto ocurre se realiza la lectura de 3 bytes adicionales, con el proposito de desechar la trama parcialmente leida, y se retorna el control de la comunicacion a la rutina "receiveData".
+<p align="justify">
+La rutina "synchronize" se encarga de sincronizar la data adquiriendo un byte por vez hasta que obtiene un byte con el primer bit en 0. Una vez esto ocurre se realiza la lectura de 3 bytes adicionales, con el proposito de desechar la trama parcialmente leida, y se retorna el control de la comunicación a la rutina "receiveData".
+</p>
 
 ```python
 
@@ -42,15 +45,19 @@ def synchronize(dataSerial):
             break
 ```
 
-<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/dia1.PNG" class="img"/>
+<p align="center">
+<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/dia1.PNG">
+</p>
 
+## Interfaz gráfica 
 
+<p align="justify">
+Para realizar la interfaz gráfica se utilizó la libreria PyQt5 en conjunto con Matplotlib y Numpy para realizar la parte de los gráficos. 
+</p>
 
-## Interfaz Grafica 
-
-Para realizar la interfaz grafica se utilizó la libreria PyQt5 en conjunto con Matplotlib y Numpy para realizar la parte de los graficos. 
-
-La libreria utiliza una superclase QMainWindow que tiene el proposito de ser heredada a la clase que formara la estructura de la interfaz. La clase "Window" en este caso es una subclase de la clase QMainWindow, y en cuyo constructor de clase ( el metodo __init__() de la clase) se definen todos los elementos que van a estar contenidos dentro de la interfaz. Entre estos elementos estan los botones, menus desplegables, e incluyendo la instancia del grafico que vamos a mostrar. 
+<p align="justify">
+La librería utiliza una superclase QMainWindow que tiene el proposito de ser heredada a la clase que formará la estructura de la interfaz. La clase "Window" en este caso es una subclase de la clase QMainWindow y en cuyo constructor de clase ( el metodo __init__() de la clase) se definen todos los elementos que van a estar contenidos dentro de la interfaz. Entre estos elementos estan los botones, menus desplegables, e incluyendo la instancia del grafico que se va a mostrar. 
+</p>
 
 ```python
 class Window(QMainWindow): 
@@ -77,9 +84,13 @@ class Window(QMainWindow):
 
 ```
 
-Se muestra parcialmente el metodo __init__() de la clase Window() especificado dentro del archivo interface.py. En esta parte del codigo se agregan los menu de la parte superior de la interfaz que sirven para desplegar las opciones "File", "Help" y "Save As". Asi mismo, se muestra como se inicializa el objeto MplCanvas que se utiliza para poder graficar internamente haciendo uso de Matplotlib. 
+<p align="justify">
+Se muestra parcialmente el metodo __init__() de la clase Window() especificado dentro del archivo interface.py. En esta parte del código se agregan los menus de la parte superior de la interfaz que sirven para desplegar las opciones "File", "Help" y "Save As". Asi mismo, se muestra como se inicializa el objeto MplCanvas que se utiliza para poder graficar internamente haciendo uso de Matplotlib. 
+</p>
 
-El objeto MplCanvas crea la instancia del grafico utilizando la libraria "matplotlib.backends.backend_qt5agg". A partir de esta se importa "FigureCanvasQTAgg", que es una superclase que sirve de "wraper" para la clase MplCanvas, y se importa con el alias "FigureCanvas". Dentro del constructor de la clase se realizan las preconfiguraciones necesarias para poder comenzar a graficar. 
+<p align="justify">
+El objeto MplCanvas crea la instancia del gráfico utilizando la librería "matplotlib.backends.backend_qt5agg". A partir de esta se importa "FigureCanvasQTAgg", que es una superclase que sirve de "wraper" para la clase MplCanvas, y se importa con el alias "FigureCanvas". Dentro del constructor de la clase se realizan las preconfiguraciones necesarias para poder comenzar a graficar. 
+</p>
 
 ```python
 class MplCanvas(FigureCanvas):
@@ -101,10 +112,13 @@ class MplCanvas(FigureCanvas):
         self.axes.set_yticklabels([])
 ```
 
-En esta figura se observa como se utiliza el constructor de la superclase para poder crear el grafico dentro de la interfaz con FigureCanvas.__init(...). Luego, una vez creada la figura es posible modificarla como se muestra. 
+<p align="justify">
+En esta figura se observa como se utiliza el constructor de la superclase para poder crear el gráfico dentro de la interfaz con FigureCanvas.__init(...). Luego, una vez creada la figura es posible modificarla como se muestra. 
+</p>
 
-
-La logica de la interfaz radica en el uso de los timers provistos por la clase QTimer. Y la cual cada cierto intervalo de tiempo refresca el grafico que tiene MplCanvas. Este timer se utiliza dentro la funcion plot() de la clase Window. Esta funcion plot() llama a la funcion plot() dentro de la clase MplCanvas que adquiere los datos desde el puerto serial y grafica nuevamente los datos en el grafico. A continuacion se muestra la funcion plot() de la clase Window. 
+<p align="justify">
+La lógica de la interfaz radica en el uso de los timers provistos por la clase QTimer. Y la cual cada cierto intervalo de tiempo refresca el gráfico que tiene MplCanvas. Este timer se utiliza dentro la función plot() de la clase Window. Esta función plot() llama a la función plot() dentro de la clase MplCanvas que adquiere los datos desde el puerto serial y grafica nuevamente los datos en el gráfico. A continuación se muestra la función plot() de la clase Window. 
+</p>
 
 ```python
  def plot(self):
@@ -123,7 +137,9 @@ La logica de la interfaz radica en el uso de los timers provistos por la clase Q
 
 ```
 
-Para poder adquirir los datos e irlos actualizando cada vez que se adquieren se utilizaron diccionarios o dict() que asociaban la posicion con la data de cada sensor. En la funcion update_figure() que es llamada a partir de la funcion plot() en la clase MplCanvas se define la actualizacion de estas variables de tipo dictionary. 
+<p align="justify">
+Para poder adquirir los datos e irlos actualizando cada vez que se adquieren se utilizaron diccionarios o dict() que asociaban la posición con la data de cada sensor. En la función update_figure() que es llamada a partir de la función plot() en la clase MplCanvas se define la actualización de estas variables de tipo dictionary. 
+</p>
 
 ```python
     def update_figure(self, channels):
@@ -135,4 +151,6 @@ Para poder adquirir los datos e irlos actualizando cada vez que se adquieren se 
         self.lidar[data[0]] = data[2]
 ```
 
+<p align="justify">
 A partir de estos diccionarios es posible acceder, verificar y modificar de manera eficiente para la data recibida del puerto serial. 
+</p>
