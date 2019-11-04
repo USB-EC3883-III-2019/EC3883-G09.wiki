@@ -45,7 +45,7 @@ El filtro implementado calcula el promedio de las mediciones realizadas (dos). E
 # Enviar data
 
 <p align="justify">
-Para la comuniación serial entre el microcontrolador y la PC, se define una trama para el envío de los datos que consta de 4 bytes que, además de incluir los datos, incluye bytes de cabecera para la sincronización.
+Para la comuniación serial entre el microcontrolador y la PC, se definió una trama para el envío de los datos que consta de 4 bytes que, además de incluir los datos, incluye bytes de cabecera para la sincronización.
 </p>
 
 <p align="center">
