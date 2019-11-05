@@ -156,8 +156,9 @@ A partir de estos diccionarios es posible acceder, verificar y modificar de mane
 </p>
 
 <p aling="justify">
-La siguiente imagen muestra la interfaz al momento de iniciar el programa. En ella se muestran cinco botones:
+La siguiente imagen muestra la interfaz al momento de iniciar el programa en donde la escala radial varía de a 10cm. En ella se muestran cinco botones:
 </p>
+
 <ul>
 <li><b>Start</b>: comienza a mostrar los datos de la pantalla.</li>
 <li><b>Stop</b>: detiene el proceso de muestra de los datos.</li>
@@ -166,3 +167,12 @@ La siguiente imagen muestra la interfaz al momento de iniciar el programa. En el
 <li><b>SOLINDAR</b>: muesta u oculta la data resultante de la fusión de los sensores en color amarillo</li>
 </ul>
 
+<p align="center">
+<img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/interfaz-vacia.jpg">
+</p>
+
+# Algoritmo de fusión
+
+<p aling="justify">
+El algoritmo de fusión implementado, consta de hacer la suma de los datos de ambos sensores, ponderada por sus varianzas, las cuales se obtuvieron durante el proceso de caracterización.
+</p>
