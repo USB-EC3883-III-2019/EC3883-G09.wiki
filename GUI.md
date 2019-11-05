@@ -4,7 +4,7 @@
 La comunicación serial se realizó utilizando la librería Pyserial. Esta librería provee de una API que hace fácil el manejo de la data obtenida por puerto serial. Utiliza la clase "bytes" para representar y operar sobre data adquirida desde un puerto serial. Sobre esta clase es posible realiza operaciones bit a bit (bitwise) lo que permite realizar fácilmente el desentramado de la data recibida. 
 </p>
 
-## Desentramado 
+# Desentramado 
 
 <p align="justify">
 El desentramado se realiza utilizando la rutina "receiveData". Esta rutina adquiere la data a través de la instancia del puerto serial provista por la libreria Pyserial y lee el tamaño de una trama completa. Antes de empezar a desentramar, se verifica que la trama obtenida este alineada correctamente. Si esto es así, se procede a realizar el desentramado y asignación de los valores para la posición, sonar y lidar. Por el contrario, si no esta alineada, se procede a llamar la rutina "synchronize" para realizar el alineamiento. 
@@ -49,7 +49,7 @@ def synchronize(dataSerial):
 <img src="https://github.com/USB-EC3883-III-2019/EC3883-G09/blob/master/docs/wiki/informe/dia1.PNG">
 </p>
 
-## Interfaz gráfica 
+# Interfaz gráfica 
 
 <p align="justify">
 Para realizar la interfaz gráfica se utilizó la libreria PyQt5 en conjunto con Matplotlib y Numpy para realizar la parte de los gráficos. 
@@ -154,3 +154,15 @@ Para poder adquirir los datos e irlos actualizando cada vez que se adquieren se 
 <p align="justify">
 A partir de estos diccionarios es posible acceder, verificar y modificar de manera eficiente para la data recibida del puerto serial. 
 </p>
+
+<p aling="justify">
+La siguiente imagen muestra la interfaz al momento de iniciar el programa. En ella se muestran cinco botones:
+</p>
+<ul>
+<li><b>Start</b>: comienza a mostrar los datos de la pantalla.</li>
+<li><b>Stop</b>: detiene el proceso de muestra de los datos.</li>
+<li><b>LIDAR</b>: muesta u oculta la data medida por el lidar en color rojo</li>
+<li><b>SONAR</b>: muesta u oculta la data medida por el sonar en color azul</li>
+<li><b>SOLINDAR</b>: muesta u oculta la data resultante de la fusión de los sensores en color amarillo</li>
+</ul>
+
