@@ -8,5 +8,5 @@
 
 ***
 
-## Proyecto 2: 
+## Proyecto 2: TOWERS
 * [Anteproyecto](https://github.com/USB-EC3883-III-2019/EC3883-G09/wiki/Anteproyecto-TOWERS)
