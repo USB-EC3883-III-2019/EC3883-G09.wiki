@@ -33,7 +33,7 @@ Para que las torres transmitan el mensaje se utilizará un LED infrarrojo como e
 </p>
 
 <p align="justify">
-Como se puede ver, la trama consta de 4 bytes. El caracter a enviar se divide entre el primer y segundo byte junto con sus respectivas cabeceras. Zi con i = 1, 2, 3, 4, representa la zona a la cual debe moverse la torre i para enviar el mensaje a la torre i+1. Tomando la máxima excursión de giro de las torres como 270°, se dividira este rango en 6 zonas de 45° cada una, lo cual se puede representar con 3 bits, tal como se muestra en la trama. 
+Como se puede ver, la trama consta de 4 bytes. El caracter a enviar se divide entre el primer y segundo byte junto con sus respectivas cabeceras. Zi con i = 1, 2, 3, 4, representa la zona a la cual debe moverse la torre i para enviar el mensaje a la torre i+1. Tomando la máxima excursión de giro de las torres como 270°, se dividirá este rango en 6 zonas de 45° cada una, lo cual se puede representar con 3 bits, tal como se muestra en la trama. 
 </p>
 
 <p align="justify">
