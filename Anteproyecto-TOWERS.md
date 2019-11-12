@@ -41,3 +41,7 @@ Para enviar el mensaje, se utilizará la comunicación serial estándar RS232 ta
 </p>
 
 ### PC - Torre
+
+<p align="justify">
+Al momento de encender el microcontrolador, este esperará a que la PC le envíe por comunicación serial el indicador de si es <em>master</em> o <em>slave</em>, para luego comenzar con el proceso de envío o reenvío del mensaje, según sea el caso. La trama para este caso no se encuentra definida aún, sin embargo, se espera que sea similar a la utilizada en el caso de la comunicación entre torres.
+</p>
