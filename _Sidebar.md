@@ -13,3 +13,4 @@
 
 ### Informe Final
 * [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G09/wiki/Hardware-2)
+* [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G09/wiki/Firmware-2)
