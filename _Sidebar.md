@@ -10,4 +10,6 @@
 
 ## Proyecto 2: TOWERS
 * [Anteproyecto](https://github.com/USB-EC3883-III-2019/EC3883-G09/wiki/Anteproyecto-TOWERS)
+
+### Informe Final
 * [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G09/wiki/Hardware-2)
